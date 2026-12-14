@@ -1,0 +1,17 @@
+{
+  "version": "gebruik-20261213.1",
+  "project": "opengraph",
+  "loader": "gebruik-loader-99d29a96bf37.js",
+  "loaderHash": "99d29a96bf37",
+  "client": "usage-74abe0a7442f.js",
+  "clientHash": "74abe0a7442f",
+  "pages": [
+    "docs/carousel/index.html",
+    "docs/examples-editor.html",
+    "docs/examples-input.html",
+    "docs/index.html",
+    "docs/lexicon-config.html",
+    "docs/structure-config.html",
+    "docs/structure-editor.html"
+  ]
+}
